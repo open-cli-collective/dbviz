@@ -1,0 +1,5 @@
+/bin/
+/dist/
+/dbviz-out/
+/coverage.out
+.DS_Store
